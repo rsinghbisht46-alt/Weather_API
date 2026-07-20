@@ -1,0 +1,16 @@
+.header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.header-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+.header-subtitle {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: #666;
+}
